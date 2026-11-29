@@ -12,6 +12,7 @@ https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/repo
 - NexStore
 - SideInstaller
 - StikDebug
+- NovaSpotify
 
 ### Games
 - MeloNX

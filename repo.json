@@ -78,11 +78,11 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
       "versions": [
         {
-          "version": "1.6.1",
-          "date": "2026-10-23",
+          "version": "2.2.0",
+          "date": "2026-11-24",
           "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 10201016
+          "size": 11642855
         }
       ]
     },
@@ -94,11 +94,27 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/StikDebug.png",
       "versions": [
         {
-          "version": "3.1.15",
-          "date": "2026-10-16",
+          "version": "3.2.2",
+          "date": "2026-11-9",
           "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/StikDebug-3.1.9.ipa",
-          "size": 13543234
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/StikDebug-3.2.2.ipa",
+          "size": 16924687
+        }
+      ]
+    },
+      {
+      "name": "NovaSpotify",
+      "bundleIdentifier": "com.spotify.client",
+      "developerName": "NovaDev404",
+      "localizedDescription": "Spotify with Eevee premium, light mode option, and liquid glass Vitrine support.",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
+      "versions": [
+        {
+          "version": "v1.0.0-beta.23",
+          "date": "2026-11-29",
+          "localizedDescription": "Spotify with Eevee premium, light mode option, and liquid glass Vitrine support.",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/novaspotify-1.0.0-beta.23.ipa",
+          "size": 130890558
         }
       ]
     },
