@@ -107,7 +107,7 @@
       "bundleIdentifier": "com.spotify.client",
       "developerName": "NovaDev404",
       "localizedDescription": "Spotify with Eevee premium, light mode option, and liquid glass Vitrine support.",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Blockheads.png",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/novaspotify.png",
       "versions": [
         {
           "version": "v1.0.0-beta.23",
