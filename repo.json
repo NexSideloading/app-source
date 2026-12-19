@@ -14,11 +14,11 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/iRAM-Plus.png",
       "versions": [
         {
-          "version": "1.3.1",
-          "date": "2026-10-24",
+          "version": "1.3.2",
+          "date": "2026-12-16",
           "localizedDescription": "An app that allows you to enable Increased Memory Limit to your sideloaded apps directly on device.",
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/iRAM-Plus.ipa",
-          "size": 4562979
+          "size": 4678509
         }
       ]
     },
@@ -78,11 +78,11 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
       "versions": [
         {
-          "version": "2.2.0",
-          "date": "2026-11-24",
+          "version": "2.5.0",
+          "date": "2026-12-10",
           "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
-          "size": 11642855
+          "size": 12088921
         }
       ]
     },
@@ -94,27 +94,11 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/StikDebug.png",
       "versions": [
         {
-          "version": "3.2.2",
-          "date": "2026-11-9",
+          "version": "3.4.0",
+          "date": "2026-12-16",
           "localizedDescription": "An on-device debugger/JIT enabler for iOS versions 17.4+, powered by idevice.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/StikDebug-3.2.2.ipa",
-          "size": 16924687
-        }
-      ]
-    },
-      {
-      "name": "NovaSpotify",
-      "bundleIdentifier": "com.spotify.client",
-      "developerName": "NovaDev404",
-      "localizedDescription": "Spotify with Eevee premium, light mode option, and liquid glass Vitrine support.",
-      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/novaspotify.png",
-      "versions": [
-        {
-          "version": "v1.0.0-beta.23",
-          "date": "2026-11-29",
-          "localizedDescription": "Spotify with Eevee premium, light mode option, and liquid glass Vitrine support.",
-          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/novaspotify-1.0.0-beta.23.ipa",
-          "size": 130890558
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/StikDebug-3.4.0.ipa",
+          "size": 17399661
         }
       ]
     },
