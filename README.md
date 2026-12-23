@@ -18,3 +18,4 @@ https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/repo
 - MeloNX
 - AngelAura Amethyst MC iOS
 - The Blockheads
+- Voxel (Minecraft Java Launcher for iOS)
