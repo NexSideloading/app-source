@@ -78,8 +78,8 @@
       "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/SideInstaller.png",
       "versions": [
         {
-          "version": "2.5.0",
-          "date": "2026-12-10",
+          "version": "2.6.0",
+          "date": "2026-12-21",
           "localizedDescription": "An app that installs SideStore and LiveContainer directly on your iPhone on iOS 27, fully on-device. No PC required.",
           "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/SideInstaller.ipa",
           "size": 12088921
@@ -117,6 +117,22 @@
           "size": 85208920
         }
       ]
-    }
+    },
+    {
+      "name": "Voxel",
+      "bundleIdentifier": "dev.voxel.game",
+      "developerName": "@Voxel_MC_IOS",
+      "localizedDescription": "Voxel is a native Minecraft Java Edition client for iOS built on Rust with Metal graphics, running without JIT or a jailbreak. It supports two game versions, 26.3 and 1.12.2 (Beta), plus skins, shaders and resource packs from Modrinth, touch controls, gamepad and gyro support, and online play with friends.",
+      "iconURL": "https://raw.githubusercontent.com/NexSideloading/app-source/refs/heads/main/icons/Voxel.png",
+      "versions": [
+        {
+          "version": "0.17.1",
+          "date": "2026-12-21",
+          "localizedDescription": "Voxel is a native Minecraft Java Edition client for iOS built on Rust with Metal graphics, running without JIT or a jailbreak. It supports two game versions, 26.3 and 1.12.2 (Beta), plus skins, shaders and resource packs from Modrinth, touch controls, gamepad and gyro support, and online play with friends.",
+          "downloadURL": "https://github.com/NexSideloading/app-source/releases/download/ipa-files/Voxel-ios-0.17.1-english-default.ipa",
+          "size": 65025965
+        }
+      ]
+    },
   ]
 }
